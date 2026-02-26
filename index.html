@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automap Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="logo">w</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact us</a></li>
+            <li><a href="#about">About us</a></li>
+        </ul>
+        <button class="login-btn" onclick="location.href='#login'">Login</button>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>Automap Intelligence.<br>Accelerate Growth.</h1>
+            <p>Powered SaaS platform empowers businesses to streamline operations, automate repetitive tasks, and make smarter decisions.</p>
+            <div class="hero-btns">
+                <button class="btn-primary" onclick="alert('Starting...')">Get Started</button>
+                <button class="btn-secondary" onclick="document.getElementById('about').scrollIntoView()">See Details</button>
+            </div>
+
+            <div class="stats">
+                <div class="stat-item"><h3>120K+</h3><p>Clients</p></div>
+                <div class="stat-item"><h3>150+</h3><p>Projects</p></div>
+                <div class="stat-item"><h3>32K+</h3><p>5-Star Reviews</p></div>
+            </div>
+        </section>
+
+        <section id="services" class="content-sec">
+            <h2>Our Services</h2>
+            <div class="card">AI Automation</div>
+            <div class="card">SaaS Solution</div>
+        </section>
+
+        <section id="about" class="content-sec" style="background: #0a0a0a;">
+            <h2>About Us</h2>
+            <p>Designed for Designers. Powered by AI.</p>
+        </section>
+        
+        <section id="contact" class="content-sec">
+            <h2>Contact Us</h2>
+            <p>Email: support@automap.ai</p>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
